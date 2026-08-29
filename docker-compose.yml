@@ -1,0 +1,97 @@
+services:
+  build:
+    build:
+      context: .
+      target: export
+    container_name: lambda-build
+    command: ["/bin/sh", "-c", "mkdir -p /out && cp /bootstrap /out/bootstrap"]
+    volumes:
+      - ./bin:/out
+
+  localstack:
+    image: localstack/localstack:3.0.0
+    container_name: lambda-localstack
+    ports:
+      - "4566:4566"
+    environment:
+      - SERVICES=s3,lambda
+      - DEFAULT_REGION=us-east-1
+      - LAMBDA_EXECUTOR=docker
+      - LAMBDA_DEFAULT_MEMORY_SIZE=3008
+      - LAMBDA_TIMEOUT=900
+      - LAMBDA_REMOVE_CONTAINERS=1
+      # LAMBDA_DOCKER_FLAGS=--memory=8g
+      - DEBUG=1
+      - BUCKET_NAME=test-bucket
+      - FUNCTION_NAME=file-manager
+      - AWS_ACCESS_KEY_ID=test
+      - AWS_SECRET_ACCESS_KEY=test
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./bin:/lambda:ro
+      - ./scripts/localstack-init.sh:/etc/localstack/init/ready.d/init.sh
+    depends_on:
+      build:
+        condition: service_completed_successfully
+
+  sonar-db:
+    image: postgres:15-alpine
+    container_name: sonar-db
+    environment:
+      POSTGRES_USER: sonar
+      POSTGRES_PASSWORD: sonar
+      POSTGRES_DB: sonar
+    volumes:
+      - sonar_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sonar -d sonar"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  sonarqube:
+    image: sonarqube:10.7.0-community
+    container_name: sonarqube
+    depends_on:
+      sonar-db:
+        condition: service_healthy
+    environment:
+      SONAR_JDBC_URL: jdbc:postgresql://sonar-db:5432/sonar
+      SONAR_JDBC_USERNAME: sonar
+      SONAR_JDBC_PASSWORD: sonar
+      SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: "true"
+    ports:
+      - "9000:9000"
+    volumes:
+      - sonarqube_data:/opt/sonarqube/data
+      - sonarqube_extensions:/opt/sonarqube/extensions
+      - sonarqube_logs:/opt/sonarqube/logs
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:9000/api/system/status | grep -q 'UP'"]
+      interval: 15s
+      timeout: 10s
+      retries: 30
+      start_period: 90s
+
+  sonar-scanner:
+    image: sonarsource/sonar-scanner-cli:11.0
+    container_name: sonar-scanner
+    environment:
+      SONAR_HOST_URL: http://sonarqube:9000
+      SONAR_TOKEN: ${SONAR_TOKEN:-}
+      SONAR_SCANNER_OPTS: -Dsonar.projectBaseDir=/usr/src
+    volumes:
+      - .:/usr/src:ro
+      - ./coverage.out:/usr/src/coverage.out:ro
+      - ./test-report.json:/usr/src/test-report.json:ro
+    working_dir: /usr/src
+    depends_on:
+      sonarqube:
+        condition: service_healthy
+    command: ["sonar-scanner", "-Dsonar.login=${SONAR_TOKEN}"]
+
+volumes:
+  sonar_db:
+  sonarqube_data:
+  sonarqube_extensions:
+  sonarqube_logs:

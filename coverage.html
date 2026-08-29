@@ -1,0 +1,525 @@
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<title>lambda-file-manager: Go Coverage Report</title>
+		<style>
+			body {
+				background: black;
+				color: rgb(80, 80, 80);
+			}
+			body, pre, #legend span {
+				font-family: Menlo, monospace;
+				font-weight: bold;
+			}
+			#topbar {
+				background: black;
+				position: fixed;
+				top: 0; left: 0; right: 0;
+				height: 42px;
+				border-bottom: 1px solid rgb(80, 80, 80);
+			}
+			#content {
+				margin-top: 50px;
+			}
+			#nav, #legend {
+				float: left;
+				margin-left: 10px;
+			}
+			#legend {
+				margin-top: 12px;
+			}
+			#nav {
+				margin-top: 10px;
+			}
+			#legend span {
+				margin: 0 5px;
+			}
+			.cov0 { color: rgb(192, 0, 0) }
+.cov1 { color: rgb(128, 128, 128) }
+.cov2 { color: rgb(116, 140, 131) }
+.cov3 { color: rgb(104, 152, 134) }
+.cov4 { color: rgb(92, 164, 137) }
+.cov5 { color: rgb(80, 176, 140) }
+.cov6 { color: rgb(68, 188, 143) }
+.cov7 { color: rgb(56, 200, 146) }
+.cov8 { color: rgb(44, 212, 149) }
+.cov9 { color: rgb(32, 224, 152) }
+.cov10 { color: rgb(20, 236, 155) }
+
+		</style>
+	</head>
+	<body>
+		<div id="topbar">
+			<div id="nav">
+				<select id="files">
+				
+				<option value="file0">github.com/tiagoiwamoto/lambda-file-manager/client.go (98.4%)</option>
+				
+				<option value="file1">github.com/tiagoiwamoto/lambda-file-manager/main.go (93.3%)</option>
+				
+				<option value="file2">github.com/tiagoiwamoto/lambda-file-manager/parser.go (100.0%)</option>
+				
+				<option value="file3">github.com/tiagoiwamoto/lambda-file-manager/processor.go (100.0%)</option>
+				
+				<option value="file4">github.com/tiagoiwamoto/lambda-file-manager/s3.go (100.0%)</option>
+				
+				</select>
+			</div>
+			<div id="legend">
+				<span>not tracked</span>
+			
+				<span class="cov0">not covered</span>
+				<span class="cov8">covered</span>
+			
+			</div>
+		</div>
+		<div id="content">
+		
+		<pre class="file" id="file0" style="display: none">package main
+
+import (
+        "bytes"
+        "encoding/csv"
+        "fmt"
+        "io"
+        "sort"
+        "strings"
+)
+
+const (
+        clientesKey   = "CLIENTES.csv"
+        dateLayout    = "2006-01-02"
+        separator     = ';'
+        headerCnpj    = "cnpj"
+        headerRent    = "rentabilidade"
+        headerPersona = "persona"
+        headerInvest  = "investimento"
+        headerCartao  = "cartao"
+        headerGiro    = "giro"
+)
+
+var csvNewWriter = func(w io.Writer) *csv.Writer { <span class="cov8" title="1">return csv.NewWriter(w) }</span>
+
+// Cliente representa uma linha do arquivo CLIENTES.csv.
+type Cliente struct {
+        Cnpj          string
+        Rentabilidade string
+        Persona       string
+        Investimento  string
+        Cartao        string
+        Giro          string
+}
+
+// header returns the CSV header as a slice of strings.
+func header() []string {
+        <span class="cov8" title="1">return []string{headerCnpj, headerRent, headerPersona, headerInvest, headerCartao, headerGiro}
+</span>}
+
+// parseCSV reads a CSV with ; separator and returns a map indexed by cnpj.
+func parseCSV(r io.Reader) (map[string]Cliente, error) {
+        <span class="cov8" title="1">reader := csv.NewReader(r)
+        reader.Comma = separator
+</span>
+        <span class="cov8" title="1">records, err := reader.ReadAll()
+        if err != nil </span>{
+                <span class="cov8" title="1">return nil, fmt.Errorf("falha ao ler CSV: %w", err)
+</span>        }
+        <span class="cov8" title="1">if len(records) == 0 </span>{
+                <span class="cov8" title="1">return make(map[string]Cliente), nil
+</span>        }
+
+        <span class="cov8" title="1">idx, err := buildHeaderIndex(records[0])
+        if err != nil </span>{
+                <span class="cov8" title="1">return nil, err
+</span>        }
+
+        <span class="cov8" title="1">clientes := make(map[string]Cliente)
+        for i, row := range records[1:] </span>{
+                <span class="cov8" title="1">if len(row) &lt; len(header()) </span>{
+                        <span class="cov0" title="0">return nil, fmt.Errorf("linha %d com colunas insuficientes", i+2)
+</span>                }
+
+                <span class="cov8" title="1">c := Cliente{
+                        Cnpj:          strings.TrimSpace(row[idx[headerCnpj]]),
+                        Rentabilidade: strings.TrimSpace(row[idx[headerRent]]),
+                        Persona:       strings.TrimSpace(row[idx[headerPersona]]),
+                        Investimento:  strings.TrimSpace(row[idx[headerInvest]]),
+                        Cartao:        strings.TrimSpace(row[idx[headerCartao]]),
+                        Giro:          strings.TrimSpace(row[idx[headerGiro]]),
+</span>                }
+
+                <span class="cov8" title="1">if c.Cnpj == "" </span>{
+                        <span class="cov8" title="1">return nil, fmt.Errorf("linha %d com cnpj vazio", i+2)
+</span>                }
+                <span class="cov8" title="1">clientes[c.Cnpj] = c</span>
+        }
+
+        <span class="cov8" title="1">return clientes, nil</span>
+}
+
+// buildHeaderIndex maps each required header to its column index.
+func buildHeaderIndex(headers []string) (map[string]int, error) {
+        <span class="cov8" title="1">idx := make(map[string]int)
+        for i, h := range headers </span>{
+                <span class="cov8" title="1">idx[strings.ToLower(strings.TrimSpace(h))] = i
+</span>        }
+
+        <span class="cov8" title="1">for _, h := range header() </span>{
+                <span class="cov8" title="1">if _, ok := idx[h]; !ok </span>{
+                        <span class="cov8" title="1">return nil, fmt.Errorf("cabeçalho obrigatório não encontrado: %s", h)
+</span>                }
+        }
+        <span class="cov8" title="1">return idx, nil</span>
+}
+
+// clientesToCSV serializes the client map back to CSV with ; separator.
+func clientesToCSV(clientes map[string]Cliente) ([]byte, error) {
+        <span class="cov8" title="1">var cnpjs []string
+        for cnpj := range clientes </span>{
+                <span class="cov8" title="1">cnpjs = append(cnpjs, cnpj)
+</span>        }
+        <span class="cov8" title="1">sort.Strings(cnpjs)
+</span>
+        <span class="cov8" title="1">var buf bytes.Buffer
+        writer := csvNewWriter(&amp;buf)
+        writer.Comma = separator
+</span>
+        <span class="cov8" title="1">_ = writer.Write(header())
+        for _, cnpj := range cnpjs </span>{
+                <span class="cov8" title="1">c := clientes[cnpj]
+                _ = writer.Write([]string{c.Cnpj, c.Rentabilidade, c.Persona, c.Investimento, c.Cartao, c.Giro})
+</span>        }
+        <span class="cov8" title="1">writer.Flush()
+</span>
+        <span class="cov8" title="1">return buf.Bytes(), writer.Error()</span>
+}
+</pre>
+		
+		<pre class="file" id="file1" style="display: none">package main
+
+import (
+        "context"
+        "fmt"
+        "log"
+        "os"
+
+        "github.com/aws/aws-lambda-go/events"
+        "github.com/aws/aws-lambda-go/lambda"
+        "github.com/aws/aws-sdk-go-v2/aws"
+        "github.com/aws/aws-sdk-go-v2/config"
+        "github.com/aws/aws-sdk-go-v2/service/s3"
+)
+
+var (
+        startLambda       = func() { <span class="cov0" title="0">lambda.Start(handler) }</span>
+        loadDefaultConfig = config.LoadDefaultConfig
+        newS3FromConfig   = func(cfg aws.Config) s3Client { <span class="cov0" title="0">return s3.NewFromConfig(cfg) }</span>
+)
+
+func main() {
+        <span class="cov8" title="1">startLambda()
+</span>}
+
+func handler(ctx context.Context, s3Event events.S3Event) error {
+        <span class="cov8" title="1">cfg, err := loadDefaultConfig(ctx)
+        if err != nil </span>{
+                <span class="cov8" title="1">return fmt.Errorf("falha ao carregar configuração AWS: %w", err)
+</span>        }
+
+        <span class="cov8" title="1">svc := newS3FromConfig(cfg)
+        expectedBucket := os.Getenv("BUCKET_NAME")
+</span>
+        <span class="cov8" title="1">for _, record := range s3Event.Records </span>{
+                <span class="cov8" title="1">bucket := record.S3.Bucket.Name
+                key := record.S3.Object.Key
+</span>
+                <span class="cov8" title="1">if expectedBucket != "" &amp;&amp; bucket != expectedBucket </span>{
+                        <span class="cov8" title="1">log.Printf("bucket inesperado: %s, ignorando %s", bucket, key)
+                        continue</span>
+                }
+
+                <span class="cov8" title="1">parsed := parseKey(key)
+                if !parsed.Ok </span>{
+                        <span class="cov8" title="1">log.Printf("arquivo ignorado: %s", key)
+                        continue</span>
+                }
+
+                <span class="cov8" title="1">if parsed.Date != today() </span>{
+                        <span class="cov8" title="1">log.Printf("data %s do arquivo %s não é a data atual %s, ignorando", parsed.Date, key, today())
+                        continue</span>
+                }
+
+                <span class="cov8" title="1">if err := process(ctx, svc, bucket, parsed.Op, key, parsed.Date); err != nil </span>{
+                        <span class="cov8" title="1">return fmt.Errorf("erro ao processar %s: %w", key, err)
+</span>                }
+        }
+
+        <span class="cov8" title="1">return nil</span>
+}
+</pre>
+		
+		<pre class="file" id="file2" style="display: none">package main
+
+import (
+        "fmt"
+        "path"
+        "strings"
+        "time"
+)
+
+var validPrefixes = []string{"INCLUIR", "ALTERAR", "REMOVER"}
+
+// operation representa as operações suportadas.
+type operation string
+
+const (
+        opIncluir operation = "INCLUIR"
+        opAlterar operation = "ALTERAR"
+        opRemover operation = "REMOVER"
+)
+
+// parsedKey contém o resultado do parse do nome do arquivo.
+type parsedKey struct {
+        Op   operation
+        Date string
+        Ok   bool
+}
+
+// parseKey extrai a operação e a data de nomes como INCLUIR-2026-08-27.csv.
+func parseKey(key string) parsedKey {
+        <span class="cov8" title="1">baseName := path.Base(key)
+        if !strings.HasSuffix(baseName, ".csv") </span>{
+                <span class="cov8" title="1">return parsedKey{Ok: false}
+</span>        }
+
+        <span class="cov8" title="1">base := strings.TrimSuffix(baseName, ".csv")
+        parts := strings.Split(base, "-")
+        if len(parts) != 4 </span>{
+                <span class="cov8" title="1">return parsedKey{Ok: false}
+</span>        }
+
+        <span class="cov8" title="1">prefix := operation(parts[0])
+        if !isValidPrefix(prefix) </span>{
+                <span class="cov8" title="1">return parsedKey{Ok: false}
+</span>        }
+
+        <span class="cov8" title="1">date := fmt.Sprintf("%s-%s-%s", parts[1], parts[2], parts[3])
+        if _, err := time.Parse(dateLayout, date); err != nil </span>{
+                <span class="cov8" title="1">return parsedKey{Ok: false}
+</span>        }
+
+        <span class="cov8" title="1">return parsedKey{Op: prefix, Date: date, Ok: true}</span>
+}
+
+func isValidPrefix(p operation) bool {
+        <span class="cov8" title="1">switch p </span>{
+        case opIncluir, opAlterar, opRemover:
+                <span class="cov8" title="1">return true</span>
+        }
+        <span class="cov8" title="1">return false</span>
+}
+
+// today retorna a data atual no formato AAAA-MM-DD (UTC).
+func today() string {
+        <span class="cov8" title="1">return time.Now().UTC().Format(dateLayout)
+</span>}
+</pre>
+		
+		<pre class="file" id="file3" style="display: none">package main
+
+import (
+        "context"
+        "fmt"
+        "log"
+)
+
+// process executa a operação de carga solicitada e salva o CLIENTES.csv atualizado.
+// Sempre cria o backup CLIENTES-AAAA-MM-DD-BKP.csv quando CLIENTES.csv já existe.
+func process(ctx context.Context, svc s3Client, bucket string, op operation, sourceKey, fileDate string) error {
+        <span class="cov8" title="1">clientes, exists, err := loadClientes(ctx, svc, bucket)
+        if err != nil </span>{
+                <span class="cov8" title="1">return err
+</span>        }
+
+        <span class="cov8" title="1">if !exists &amp;&amp; op != opIncluir </span>{
+                <span class="cov8" title="1">return fmt.Errorf("%s não encontrado e operação %s requer base existente", clientesKey, op)
+</span>        }
+
+        <span class="cov8" title="1">incoming, err := loadCSV(ctx, svc, bucket, sourceKey)
+        if err != nil </span>{
+                <span class="cov8" title="1">return err
+</span>        }
+
+        <span class="cov8" title="1">if exists </span>{
+                <span class="cov8" title="1">backupKey := fmt.Sprintf("CLIENTES-%s-BKP-%s.csv", fileDate, op)
+                if err := copyObject(ctx, svc, bucket, clientesKey, backupKey); err != nil </span>{
+                        <span class="cov8" title="1">return fmt.Errorf("falha ao criar backup %s: %w", backupKey, err)
+</span>                }
+                <span class="cov8" title="1">log.Printf("backup criado: %s", backupKey)</span>
+        }
+
+        <span class="cov8" title="1">switch op </span>{
+        case opIncluir:
+                <span class="cov8" title="1">include(clientes, incoming)</span>
+        case opAlterar:
+                <span class="cov8" title="1">update(clientes, incoming)</span>
+        case opRemover:
+                <span class="cov8" title="1">remove(clientes, incoming)</span>
+        }
+
+        <span class="cov8" title="1">return saveClientes(ctx, svc, bucket, clientes)</span>
+}
+
+// include adiciona novos clientes ao mapa, ignorando cnpjs já existentes.
+func include(clientes, incoming map[string]Cliente) {
+        <span class="cov8" title="1">for cnpj, c := range incoming </span>{
+                <span class="cov8" title="1">if _, exists := clientes[cnpj]; exists </span>{
+                        <span class="cov8" title="1">log.Printf("cnpj %s já existe, pulando inclusão", cnpj)
+                        continue</span>
+                }
+                <span class="cov8" title="1">clientes[cnpj] = c</span>
+        }
+}
+
+// update altera clientes existentes identificados pelo cnpj.
+func update(clientes, incoming map[string]Cliente) {
+        <span class="cov8" title="1">for cnpj, c := range incoming </span>{
+                <span class="cov8" title="1">if _, exists := clientes[cnpj]; !exists </span>{
+                        <span class="cov8" title="1">log.Printf("cnpj %s não encontrado para alteração", cnpj)
+                        continue</span>
+                }
+                <span class="cov8" title="1">clientes[cnpj] = c</span>
+        }
+}
+
+// remove exclui do mapa todos os cnpjs presentes no arquivo de entrada.
+func remove(clientes, incoming map[string]Cliente) {
+        <span class="cov8" title="1">for cnpj := range incoming </span>{
+                <span class="cov8" title="1">delete(clientes, cnpj)
+</span>        }
+}
+</pre>
+		
+		<pre class="file" id="file4" style="display: none">package main
+
+import (
+        "bytes"
+        "context"
+        "errors"
+        "fmt"
+        "net/url"
+
+        "github.com/aws/aws-sdk-go-v2/service/s3"
+        "github.com/aws/aws-sdk-go-v2/service/s3/types"
+)
+
+type s3Client interface {
+        GetObject(ctx context.Context, params *s3.GetObjectInput, optFns ...func(*s3.Options)) (*s3.GetObjectOutput, error)
+        PutObject(ctx context.Context, params *s3.PutObjectInput, optFns ...func(*s3.Options)) (*s3.PutObjectOutput, error)
+        CopyObject(ctx context.Context, params *s3.CopyObjectInput, optFns ...func(*s3.Options)) (*s3.CopyObjectOutput, error)
+}
+
+// loadClientes carrega o arquivo CLIENTES.csv do bucket.
+// Retorna ok=false quando o arquivo ainda não existe.
+func loadClientes(ctx context.Context, svc s3Client, bucket string) (map[string]Cliente, bool, error) {
+        <span class="cov8" title="1">obj, err := svc.GetObject(ctx, &amp;s3.GetObjectInput{
+                Bucket: &amp;bucket,
+                Key:    stringPtr(clientesKey),
+        })
+        if err != nil </span>{
+                <span class="cov8" title="1">var nfe *types.NoSuchKey
+                if errors.As(err, &amp;nfe) </span>{
+                        <span class="cov8" title="1">return make(map[string]Cliente), false, nil
+</span>                }
+                <span class="cov8" title="1">return nil, false, fmt.Errorf("falha ao carregar %s: %w", clientesKey, err)</span>
+        }
+        <span class="cov8" title="1">defer obj.Body.Close()
+</span>
+        <span class="cov8" title="1">clientes, err := parseCSV(obj.Body)
+        if err != nil </span>{
+                <span class="cov8" title="1">return nil, false, err
+</span>        }
+        <span class="cov8" title="1">return clientes, true, nil</span>
+}
+
+// loadCSV carrega qualquer arquivo CSV do bucket.
+func loadCSV(ctx context.Context, svc s3Client, bucket, key string) (map[string]Cliente, error) {
+        <span class="cov8" title="1">obj, err := svc.GetObject(ctx, &amp;s3.GetObjectInput{
+                Bucket: &amp;bucket,
+                Key:    &amp;key,
+        })
+        if err != nil </span>{
+                <span class="cov8" title="1">return nil, fmt.Errorf("falha ao carregar %s: %w", key, err)
+</span>        }
+        <span class="cov8" title="1">defer obj.Body.Close()
+</span>
+        <span class="cov8" title="1">return parseCSV(obj.Body)</span>
+}
+
+// saveClientes grava o mapa de clientes no arquivo CLIENTES.csv do bucket.
+func saveClientes(ctx context.Context, svc s3Client, bucket string, clientes map[string]Cliente) error {
+        <span class="cov8" title="1">data, err := clientesToCSV(clientes)
+        if err != nil </span>{
+                <span class="cov8" title="1">return err
+</span>        }
+
+        <span class="cov8" title="1">_, err = svc.PutObject(ctx, &amp;s3.PutObjectInput{
+                Bucket:      &amp;bucket,
+                Key:         stringPtr(clientesKey),
+                Body:        bytes.NewReader(data),
+                ContentType: stringPtr("text/csv"),
+        })
+        if err != nil </span>{
+                <span class="cov8" title="1">return fmt.Errorf("falha ao salvar %s: %w", clientesKey, err)
+</span>        }
+        <span class="cov8" title="1">return nil</span>
+}
+
+// copyObject faz uma cópia S3 de srcKey para dstKey no mesmo bucket.
+func copyObject(ctx context.Context, svc s3Client, bucket, srcKey, dstKey string) error {
+        <span class="cov8" title="1">source := fmt.Sprintf("%s/%s", url.PathEscape(bucket), url.PathEscape(srcKey))
+        _, err := svc.CopyObject(ctx, &amp;s3.CopyObjectInput{
+                Bucket:     &amp;bucket,
+                CopySource: &amp;source,
+                Key:        &amp;dstKey,
+        })
+        return err
+</span>}
+
+func stringPtr(s string) *string {
+        <span class="cov8" title="1">return &amp;s
+</span>}
+</pre>
+		
+		</div>
+	</body>
+	<script>
+	(function() {
+		var files = document.getElementById('files');
+		var visible;
+		files.addEventListener('change', onChange, false);
+		function select(part) {
+			if (visible)
+				visible.style.display = 'none';
+			visible = document.getElementById(part);
+			if (!visible)
+				return;
+			files.value = part;
+			visible.style.display = 'block';
+			location.hash = part;
+		}
+		function onChange() {
+			select(files.value);
+			window.scrollTo(0, 0);
+		}
+		if (location.hash != "") {
+			select(location.hash.substr(1));
+		}
+		if (!visible) {
+			select("file0");
+		}
+	})();
+	</script>
+</html>

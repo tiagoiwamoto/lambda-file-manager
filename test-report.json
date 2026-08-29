@@ -1,0 +1,281 @@
+{"Time":"2026-08-28T08:30:31.182452996-03:00","Action":"start","Package":"github.com/tiagoiwamoto/lambda-file-manager"}
+{"Time":"2026-08-28T08:30:31.185996402-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHeader"}
+{"Time":"2026-08-28T08:30:31.186062638-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHeader","Output":"=== RUN   TestHeader\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.186105414-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHeader","Output":"--- PASS: TestHeader (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.186126033-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHeader","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.186500265-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex"}
+{"Time":"2026-08-28T08:30:31.186518069-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex","Output":"=== RUN   TestBuildHeaderIndex\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.18653157-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex/success"}
+{"Time":"2026-08-28T08:30:31.186535953-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex/success","Output":"=== RUN   TestBuildHeaderIndex/success\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.186593542-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex/success","Output":"--- PASS: TestBuildHeaderIndex/success (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.186853889-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex/success","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.186875611-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex/missing_header"}
+{"Time":"2026-08-28T08:30:31.186881635-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex/missing_header","Output":"=== RUN   TestBuildHeaderIndex/missing_header\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187017423-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex/missing_header","Output":"--- PASS: TestBuildHeaderIndex/missing_header (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187032334-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex/missing_header","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187044708-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex","Output":"--- PASS: TestBuildHeaderIndex (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187049544-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestBuildHeaderIndex","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.18705525-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV"}
+{"Time":"2026-08-28T08:30:31.187213938-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV","Output":"=== RUN   TestParseCSV\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187224573-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/success"}
+{"Time":"2026-08-28T08:30:31.187228763-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/success","Output":"=== RUN   TestParseCSV/success\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187245389-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/success","Output":"--- PASS: TestParseCSV/success (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.18725768-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/success","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187262912-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/empty"}
+{"Time":"2026-08-28T08:30:31.187266689-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/empty","Output":"=== RUN   TestParseCSV/empty\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187276203-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/empty","Output":"--- PASS: TestParseCSV/empty (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187280822-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/empty","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187284769-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/read_error"}
+{"Time":"2026-08-28T08:30:31.187288464-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/read_error","Output":"=== RUN   TestParseCSV/read_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187306036-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/read_error","Output":"--- PASS: TestParseCSV/read_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187310853-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/read_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187315256-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/missing_header"}
+{"Time":"2026-08-28T08:30:31.187318956-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/missing_header","Output":"=== RUN   TestParseCSV/missing_header\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187324006-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/missing_header","Output":"--- PASS: TestParseCSV/missing_header (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187330326-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/missing_header","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187340529-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/insufficient_columns"}
+{"Time":"2026-08-28T08:30:31.18734456-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/insufficient_columns","Output":"=== RUN   TestParseCSV/insufficient_columns\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187351594-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/insufficient_columns","Output":"--- PASS: TestParseCSV/insufficient_columns (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187355983-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/insufficient_columns","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187359833-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/empty_cnpj"}
+{"Time":"2026-08-28T08:30:31.18736333-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/empty_cnpj","Output":"=== RUN   TestParseCSV/empty_cnpj\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187367685-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/empty_cnpj","Output":"--- PASS: TestParseCSV/empty_cnpj (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187371594-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV/empty_cnpj","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187375753-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV","Output":"--- PASS: TestParseCSV (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187382657-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseCSV","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187387-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV"}
+{"Time":"2026-08-28T08:30:31.187391125-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV","Output":"=== RUN   TestClientesToCSV\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187395285-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/success"}
+{"Time":"2026-08-28T08:30:31.187399077-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/success","Output":"=== RUN   TestClientesToCSV/success\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187403875-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/success","Output":"--- PASS: TestClientesToCSV/success (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187407937-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/success","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187411768-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/empty"}
+{"Time":"2026-08-28T08:30:31.18741538-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/empty","Output":"=== RUN   TestClientesToCSV/empty\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187419826-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/empty","Output":"--- PASS: TestClientesToCSV/empty (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187423875-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/empty","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187427766-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/writer_error_header"}
+{"Time":"2026-08-28T08:30:31.187431293-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/writer_error_header","Output":"=== RUN   TestClientesToCSV/writer_error_header\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187436841-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/writer_error_header","Output":"--- PASS: TestClientesToCSV/writer_error_header (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187442654-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/writer_error_header","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187447247-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/writer_error_row"}
+{"Time":"2026-08-28T08:30:31.18745174-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/writer_error_row","Output":"=== RUN   TestClientesToCSV/writer_error_row\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187456322-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/writer_error_row","Output":"--- PASS: TestClientesToCSV/writer_error_row (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187460368-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV/writer_error_row","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187464511-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV","Output":"--- PASS: TestClientesToCSV (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187470384-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestClientesToCSV","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187474578-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestMainFunc"}
+{"Time":"2026-08-28T08:30:31.187478134-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestMainFunc","Output":"=== RUN   TestMainFunc\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187482684-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestMainFunc","Output":"--- PASS: TestMainFunc (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187486673-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestMainFunc","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187490408-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler"}
+{"Time":"2026-08-28T08:30:31.187493938-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler","Output":"=== RUN   TestHandler\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187497911-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/config_error"}
+{"Time":"2026-08-28T08:30:31.187501475-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/config_error","Output":"=== RUN   TestHandler/config_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187505962-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/config_error","Output":"--- PASS: TestHandler/config_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187509985-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/config_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.18751366-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/empty_event"}
+{"Time":"2026-08-28T08:30:31.187517179-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/empty_event","Output":"=== RUN   TestHandler/empty_event\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.18752143-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/empty_event","Output":"--- PASS: TestHandler/empty_event (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187525408-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/empty_event","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187529173-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/bucket_mismatch"}
+{"Time":"2026-08-28T08:30:31.187532624-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/bucket_mismatch","Output":"=== RUN   TestHandler/bucket_mismatch\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187536663-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/bucket_mismatch","Output":"2026/08/28 08:30:31 bucket inesperado: other-bucket, ignorando INCLUIR-2026-08-28.csv\n"}
+{"Time":"2026-08-28T08:30:31.187541086-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/bucket_mismatch","Output":"--- PASS: TestHandler/bucket_mismatch (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187545115-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/bucket_mismatch","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187548756-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/invalid_key"}
+{"Time":"2026-08-28T08:30:31.187552261-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/invalid_key","Output":"=== RUN   TestHandler/invalid_key\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187558298-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/invalid_key","Output":"2026/08/28 08:30:31 arquivo ignorado: invalid.txt\n"}
+{"Time":"2026-08-28T08:30:31.187563139-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/invalid_key","Output":"--- PASS: TestHandler/invalid_key (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187567337-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/invalid_key","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187571252-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/different_date"}
+{"Time":"2026-08-28T08:30:31.187575391-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/different_date","Output":"=== RUN   TestHandler/different_date\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.18757977-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/different_date","Output":"2026/08/28 08:30:31 data 1999-01-01 do arquivo INCLUIR-1999-01-01.csv não é a data atual 2026-08-28, ignorando\n"}
+{"Time":"2026-08-28T08:30:31.18758482-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/different_date","Output":"--- PASS: TestHandler/different_date (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187588931-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/different_date","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187592791-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/process_success"}
+{"Time":"2026-08-28T08:30:31.18759634-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/process_success","Output":"=== RUN   TestHandler/process_success\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.18760334-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/process_success","Output":"--- PASS: TestHandler/process_success (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.18760775-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/process_success","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187611662-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/process_error"}
+{"Time":"2026-08-28T08:30:31.187615199-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/process_error","Output":"=== RUN   TestHandler/process_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187619538-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/process_error","Output":"--- PASS: TestHandler/process_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187623603-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/process_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.18762734-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/bucket_env_not_set"}
+{"Time":"2026-08-28T08:30:31.18763088-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/bucket_env_not_set","Output":"=== RUN   TestHandler/bucket_env_not_set\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187635268-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/bucket_env_not_set","Output":"--- PASS: TestHandler/bucket_env_not_set (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187639108-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler/bucket_env_not_set","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187645136-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler","Output":"--- PASS: TestHandler (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187649488-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestHandler","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187653327-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey"}
+{"Time":"2026-08-28T08:30:31.187657558-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey","Output":"=== RUN   TestParseKey\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.18766222-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_INCLUIR"}
+{"Time":"2026-08-28T08:30:31.18766602-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_INCLUIR","Output":"=== RUN   TestParseKey/valid_INCLUIR\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187670973-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_INCLUIR","Output":"--- PASS: TestParseKey/valid_INCLUIR (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187675246-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_INCLUIR","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187679043-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_ALTERAR"}
+{"Time":"2026-08-28T08:30:31.187682697-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_ALTERAR","Output":"=== RUN   TestParseKey/valid_ALTERAR\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187687032-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_ALTERAR","Output":"--- PASS: TestParseKey/valid_ALTERAR (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187691181-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_ALTERAR","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187694896-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_REMOVER"}
+{"Time":"2026-08-28T08:30:31.187698389-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_REMOVER","Output":"=== RUN   TestParseKey/valid_REMOVER\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187703108-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_REMOVER","Output":"--- PASS: TestParseKey/valid_REMOVER (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187707094-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/valid_REMOVER","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187710855-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_suffix"}
+{"Time":"2026-08-28T08:30:31.187714342-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_suffix","Output":"=== RUN   TestParseKey/invalid_suffix\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187718585-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_suffix","Output":"--- PASS: TestParseKey/invalid_suffix (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187722546-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_suffix","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187726141-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/wrong_number_of_parts"}
+{"Time":"2026-08-28T08:30:31.187729582-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/wrong_number_of_parts","Output":"=== RUN   TestParseKey/wrong_number_of_parts\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187736081-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/wrong_number_of_parts","Output":"--- PASS: TestParseKey/wrong_number_of_parts (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.18774075-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/wrong_number_of_parts","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187745192-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_prefix"}
+{"Time":"2026-08-28T08:30:31.187748818-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_prefix","Output":"=== RUN   TestParseKey/invalid_prefix\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187753195-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_prefix","Output":"--- PASS: TestParseKey/invalid_prefix (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187757387-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_prefix","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187761295-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_date"}
+{"Time":"2026-08-28T08:30:31.187765033-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_date","Output":"=== RUN   TestParseKey/invalid_date\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187769391-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_date","Output":"--- PASS: TestParseKey/invalid_date (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187774755-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/invalid_date","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187778831-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/path_with_folder"}
+{"Time":"2026-08-28T08:30:31.187782424-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/path_with_folder","Output":"=== RUN   TestParseKey/path_with_folder\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187786972-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/path_with_folder","Output":"--- PASS: TestParseKey/path_with_folder (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187791002-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey/path_with_folder","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187795173-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey","Output":"--- PASS: TestParseKey (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187799209-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestParseKey","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.18780285-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestIsValidPrefix"}
+{"Time":"2026-08-28T08:30:31.187806317-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestIsValidPrefix","Output":"=== RUN   TestIsValidPrefix\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187810798-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestIsValidPrefix","Output":"--- PASS: TestIsValidPrefix (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187814614-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestIsValidPrefix","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.18781876-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestToday"}
+{"Time":"2026-08-28T08:30:31.187824541-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestToday","Output":"=== RUN   TestToday\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187829595-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestToday","Output":"--- PASS: TestToday (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187833872-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestToday","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187837757-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestInclude"}
+{"Time":"2026-08-28T08:30:31.187841255-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestInclude","Output":"=== RUN   TestInclude\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187845293-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestInclude","Output":"2026/08/28 08:30:31 cnpj 11111111111111 já existe, pulando inclusão\n"}
+{"Time":"2026-08-28T08:30:31.187850496-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestInclude","Output":"--- PASS: TestInclude (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187854619-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestInclude","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187858469-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestUpdate"}
+{"Time":"2026-08-28T08:30:31.187861921-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestUpdate","Output":"=== RUN   TestUpdate\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187866029-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestUpdate","Output":"2026/08/28 08:30:31 cnpj 33333333333333 não encontrado para alteração\n"}
+{"Time":"2026-08-28T08:30:31.187870521-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestUpdate","Output":"--- PASS: TestUpdate (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187874401-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestUpdate","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187878024-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestRemove"}
+{"Time":"2026-08-28T08:30:31.18788156-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestRemove","Output":"=== RUN   TestRemove\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187885726-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestRemove","Output":"--- PASS: TestRemove (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187889459-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestRemove","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187893287-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess"}
+{"Time":"2026-08-28T08:30:31.187896671-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess","Output":"=== RUN   TestProcess\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187900562-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/INCLUIR_without_existing_clientes"}
+{"Time":"2026-08-28T08:30:31.187904259-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/INCLUIR_without_existing_clientes","Output":"=== RUN   TestProcess/INCLUIR_without_existing_clientes\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187908973-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/INCLUIR_without_existing_clientes","Output":"--- PASS: TestProcess/INCLUIR_without_existing_clientes (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.1879147-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/INCLUIR_without_existing_clientes","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187919067-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/ALTERAR_with_existing_clientes"}
+{"Time":"2026-08-28T08:30:31.187922707-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/ALTERAR_with_existing_clientes","Output":"=== RUN   TestProcess/ALTERAR_with_existing_clientes\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187929404-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/ALTERAR_with_existing_clientes","Output":"2026/08/28 08:30:31 backup criado: CLIENTES-2026-08-27-BKP-ALTERAR.csv\n"}
+{"Time":"2026-08-28T08:30:31.187934673-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/ALTERAR_with_existing_clientes","Output":"--- PASS: TestProcess/ALTERAR_with_existing_clientes (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187938902-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/ALTERAR_with_existing_clientes","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187942891-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/REMOVER"}
+{"Time":"2026-08-28T08:30:31.187946744-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/REMOVER","Output":"=== RUN   TestProcess/REMOVER\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187951026-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/REMOVER","Output":"2026/08/28 08:30:31 backup criado: CLIENTES-2026-08-27-BKP-REMOVER.csv\n"}
+{"Time":"2026-08-28T08:30:31.187955743-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/REMOVER","Output":"--- PASS: TestProcess/REMOVER (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187959788-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/REMOVER","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187963487-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/ALTERAR_without_existing_clientes"}
+{"Time":"2026-08-28T08:30:31.187967333-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/ALTERAR_without_existing_clientes","Output":"=== RUN   TestProcess/ALTERAR_without_existing_clientes\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187971916-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/ALTERAR_without_existing_clientes","Output":"--- PASS: TestProcess/ALTERAR_without_existing_clientes (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187975954-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/ALTERAR_without_existing_clientes","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187979661-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/load_clientes_error"}
+{"Time":"2026-08-28T08:30:31.187983268-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/load_clientes_error","Output":"=== RUN   TestProcess/load_clientes_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187987702-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/load_clientes_error","Output":"--- PASS: TestProcess/load_clientes_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.187992276-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/load_clientes_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.187998508-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/load_csv_error"}
+{"Time":"2026-08-28T08:30:31.188002315-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/load_csv_error","Output":"=== RUN   TestProcess/load_csv_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188006997-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/load_csv_error","Output":"--- PASS: TestProcess/load_csv_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188011174-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/load_csv_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188015127-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/copy_error"}
+{"Time":"2026-08-28T08:30:31.188018685-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/copy_error","Output":"=== RUN   TestProcess/copy_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188023238-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/copy_error","Output":"--- PASS: TestProcess/copy_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188027308-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/copy_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188031276-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/save_error"}
+{"Time":"2026-08-28T08:30:31.188034831-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/save_error","Output":"=== RUN   TestProcess/save_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.18803885-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/save_error","Output":"2026/08/28 08:30:31 backup criado: CLIENTES-2026-08-27-BKP-ALTERAR.csv\n"}
+{"Time":"2026-08-28T08:30:31.1880433-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/save_error","Output":"--- PASS: TestProcess/save_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188047176-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess/save_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.18805144-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess","Output":"--- PASS: TestProcess (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188055313-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestProcess","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188058951-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes"}
+{"Time":"2026-08-28T08:30:31.188062505-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes","Output":"=== RUN   TestLoadClientes\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188066467-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/not_found"}
+{"Time":"2026-08-28T08:30:31.188070076-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/not_found","Output":"=== RUN   TestLoadClientes/not_found\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188080975-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/not_found","Output":"--- PASS: TestLoadClientes/not_found (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188085941-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/not_found","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188091839-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/success"}
+{"Time":"2026-08-28T08:30:31.188095691-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/success","Output":"=== RUN   TestLoadClientes/success\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188100243-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/success","Output":"--- PASS: TestLoadClientes/success (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188104495-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/success","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188108551-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/get_object_error"}
+{"Time":"2026-08-28T08:30:31.188124274-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/get_object_error","Output":"=== RUN   TestLoadClientes/get_object_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188129911-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/get_object_error","Output":"--- PASS: TestLoadClientes/get_object_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188134326-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/get_object_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188138408-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/parse_error"}
+{"Time":"2026-08-28T08:30:31.188141955-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/parse_error","Output":"=== RUN   TestLoadClientes/parse_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188146415-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/parse_error","Output":"--- PASS: TestLoadClientes/parse_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188150806-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes/parse_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188155013-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes","Output":"--- PASS: TestLoadClientes (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188159074-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadClientes","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188162753-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV"}
+{"Time":"2026-08-28T08:30:31.188166249-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV","Output":"=== RUN   TestLoadCSV\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188170329-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/success"}
+{"Time":"2026-08-28T08:30:31.188173751-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/success","Output":"=== RUN   TestLoadCSV/success\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188178794-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/success","Output":"--- PASS: TestLoadCSV/success (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188182991-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/success","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188186882-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/get_object_error"}
+{"Time":"2026-08-28T08:30:31.188190301-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/get_object_error","Output":"=== RUN   TestLoadCSV/get_object_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188196943-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/get_object_error","Output":"--- PASS: TestLoadCSV/get_object_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188201457-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/get_object_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188205603-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/parse_error"}
+{"Time":"2026-08-28T08:30:31.188209312-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/parse_error","Output":"=== RUN   TestLoadCSV/parse_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188213828-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/parse_error","Output":"--- PASS: TestLoadCSV/parse_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188218213-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV/parse_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188222438-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV","Output":"--- PASS: TestLoadCSV (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188226555-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestLoadCSV","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.18823353-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes"}
+{"Time":"2026-08-28T08:30:31.188237594-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes","Output":"=== RUN   TestSaveClientes\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188241931-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/success"}
+{"Time":"2026-08-28T08:30:31.188245595-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/success","Output":"=== RUN   TestSaveClientes/success\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188250014-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/success","Output":"--- PASS: TestSaveClientes/success (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188254042-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/success","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188257938-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/csv_write_error"}
+{"Time":"2026-08-28T08:30:31.188261412-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/csv_write_error","Output":"=== RUN   TestSaveClientes/csv_write_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.1882659-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/csv_write_error","Output":"--- PASS: TestSaveClientes/csv_write_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188269962-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/csv_write_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188281085-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/put_object_error"}
+{"Time":"2026-08-28T08:30:31.188286094-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/put_object_error","Output":"=== RUN   TestSaveClientes/put_object_error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188291114-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/put_object_error","Output":"--- PASS: TestSaveClientes/put_object_error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188297252-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes/put_object_error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188302103-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes","Output":"--- PASS: TestSaveClientes (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188306593-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestSaveClientes","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188310436-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject"}
+{"Time":"2026-08-28T08:30:31.188313951-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject","Output":"=== RUN   TestCopyObject\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188317992-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject/success"}
+{"Time":"2026-08-28T08:30:31.188321553-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject/success","Output":"=== RUN   TestCopyObject/success\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188325977-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject/success","Output":"--- PASS: TestCopyObject/success (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188330023-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject/success","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.1883338-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject/error"}
+{"Time":"2026-08-28T08:30:31.188337324-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject/error","Output":"=== RUN   TestCopyObject/error\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188354339-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject/error","Output":"--- PASS: TestCopyObject/error (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188361218-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject/error","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.18836695-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject","Output":"--- PASS: TestCopyObject (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188371297-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestCopyObject","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188375208-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestStringPtr"}
+{"Time":"2026-08-28T08:30:31.188378802-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestStringPtr","Output":"=== RUN   TestStringPtr\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188383315-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestStringPtr","Output":"--- PASS: TestStringPtr (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188387366-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestStringPtr","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188391083-03:00","Action":"run","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestNoSuchKeyIsType"}
+{"Time":"2026-08-28T08:30:31.188394523-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestNoSuchKeyIsType","Output":"=== RUN   TestNoSuchKeyIsType\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188398834-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestNoSuchKeyIsType","Output":"--- PASS: TestNoSuchKeyIsType (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188405075-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Test":"TestNoSuchKeyIsType","Elapsed":0}
+{"Time":"2026-08-28T08:30:31.188409185-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-08-28T08:30:31.188671798-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Output":"coverage: 98.9% of statements\n"}
+{"Time":"2026-08-28T08:30:31.18968325-03:00","Action":"output","Package":"github.com/tiagoiwamoto/lambda-file-manager","Output":"ok  \tgithub.com/tiagoiwamoto/lambda-file-manager\t0.007s\tcoverage: 98.9% of statements\n"}
+{"Time":"2026-08-28T08:30:31.190729121-03:00","Action":"pass","Package":"github.com/tiagoiwamoto/lambda-file-manager","Elapsed":0.008}
